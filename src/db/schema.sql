@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS users;
+DROP TABLE IF EXISTS items;
+
+CREATE TABLE IF NOT EXISTS users (
+  id UUID PRIMARY KEY,
+  name text NOT NULL,
+  email text
+);
